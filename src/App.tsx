@@ -9,21 +9,22 @@ import { SolverPage } from './pages/SolverPage';
 
 const THEME_STORAGE_KEY = 'chelate_theme_v1';
 
-function pageFromPathname(pathname: string): WorkspacePage {
-  if (pathname === '/game' || pathname.startsWith('/game/')) return 'game';
-  if (pathname === '/guide' || pathname.startsWith('/guide/')) return 'guide';
+function pageFromHash(hash: string): WorkspacePage {
+  const clean = hash.replace(/^#/, '');
+  if (clean === '/game' || clean.startsWith('/game/')) return 'game';
+  if (clean === '/guide' || clean.startsWith('/guide/')) return 'guide';
   return 'solver';
 }
 
-function pathnameFromPage(page: WorkspacePage): string {
-  if (page === 'game') return '/game';
-  if (page === 'guide') return '/guide';
-  return '/';
+function hashFromPage(page: WorkspacePage): string {
+  if (page === 'game') return '#/game';
+  if (page === 'guide') return '#/guide';
+  return '#/';
 }
 
 export function App() {
   const [activePage, setActivePage] = useState<WorkspacePage>(() =>
-    pageFromPathname(window.location.pathname)
+    pageFromHash(window.location.hash)
   );
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     try {
@@ -63,18 +64,18 @@ export function App() {
   }, [theme]);
 
   useEffect(() => {
-    const onPopState = () => {
-      setActivePage(pageFromPathname(window.location.pathname));
+    const onHashChange = () => {
+      setActivePage(pageFromHash(window.location.hash));
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
   const navigate = useCallback((page: WorkspacePage) => {
     setActivePage(page);
-    const nextPath = pathnameFromPage(page);
-    if (window.location.pathname !== nextPath) {
-      window.history.pushState({}, '', nextPath);
+    const nextHash = hashFromPage(page);
+    if (window.location.hash !== nextHash) {
+      window.location.hash = nextHash;
     }
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, []);
