@@ -43,15 +43,15 @@ function computeDiagramLayout(
       splitNoteLatex: '\\Delta_o',
       energyHintLatex: 't_{2g}\\;(-0.4\\Delta_o) < e_g\\;(+0.6\\Delta_o)',
       tierAnnotations: [
-        { labelLatex: 'e_g\\;(+0.6\\Delta_o)', yPct: 22, xPct: 86 },
-        { labelLatex: 't_{2g}\\;(-0.4\\Delta_o)', yPct: 72, xPct: 86 },
+        { labelLatex: 'e_g\\;(+0.6\\Delta_o)', yPct: 22, xPct: 84 },
+        { labelLatex: 't_{2g}\\;(-0.4\\Delta_o)', yPct: 72, xPct: 84 },
       ],
       items: [
-        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 33, yPct: 22, widthPct: 14 },
-        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 57, yPct: 22, widthPct: 14 },
-        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 24, yPct: 72, widthPct: 14 },
-        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 45, yPct: 72, widthPct: 14 },
-        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 66, yPct: 72, widthPct: 14 },
+        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 28, yPct: 22, widthPct: 14 },
+        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 52, yPct: 22, widthPct: 14 },
+        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 20, yPct: 72, widthPct: 14 },
+        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 40, yPct: 72, widthPct: 14 },
+        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 60, yPct: 72, widthPct: 14 },
       ],
     };
   }
@@ -61,15 +61,15 @@ function computeDiagramLayout(
       splitNoteLatex: '\\Delta_t \\approx \\tfrac{4}{9}\\Delta_o',
       energyHintLatex: 'e\\;(-0.6\\Delta_t) < t_2\\;(+0.4\\Delta_t)\\;\\text{· Always High Spin}',
       tierAnnotations: [
-        { labelLatex: 't_2\\;(+0.4\\Delta_t)', yPct: 28, xPct: 86 },
-        { labelLatex: 'e\\;(-0.6\\Delta_t)', yPct: 72, xPct: 86 },
+        { labelLatex: 't_2\\;(+0.4\\Delta_t)', yPct: 28, xPct: 84 },
+        { labelLatex: 'e\\;(-0.6\\Delta_t)', yPct: 72, xPct: 84 },
       ],
       items: [
-        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 24, yPct: 28, widthPct: 14 },
-        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 45, yPct: 28, widthPct: 14 },
-        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 66, yPct: 28, widthPct: 14 },
-        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 33, yPct: 72, widthPct: 14 },
-        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 57, yPct: 72, widthPct: 14 },
+        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 20, yPct: 28, widthPct: 14 },
+        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 40, yPct: 28, widthPct: 14 },
+        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 60, yPct: 28, widthPct: 14 },
+        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 28, yPct: 72, widthPct: 14 },
+        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 52, yPct: 72, widthPct: 14 },
       ],
     };
   }
@@ -79,15 +79,15 @@ function computeDiagramLayout(
       splitNoteLatex: '\\Delta_{sp} \\approx 1.3\\Delta_o',
       energyHintLatex: '(d_{xz} = d_{yz}) < d_{z^2} < d_{xy} \\ll d_{x^2-y^2}',
       tierAnnotations: [
-        { labelLatex: '\\text{dsp}^2\\text{ acceptor}', yPct: 14, xPct: 82 },
-        { labelLatex: '\\Delta_1', yPct: 28, xPct: 86 },
+        { labelLatex: '\\text{dsp}^2\\text{ acceptor}', yPct: 12, xPct: 80 },
+        { labelLatex: '\\Delta_1', yPct: 25, xPct: 84 },
       ],
       items: [
-        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 45, yPct: 14, widthPct: 18 },
-        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 45, yPct: 42, widthPct: 18 },
-        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 45, yPct: 62, widthPct: 18 },
-        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 32, yPct: 82, widthPct: 16 },
-        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 58, yPct: 82, widthPct: 16 },
+        { id: 'd_x2y2', latex: 'd_{x^2-y^2}', electrons: getOcc('d_x2y2'), xPct: 40, yPct: 12, widthPct: 18 },
+        { id: 'd_xy', latex: 'd_{xy}', electrons: getOcc('d_xy'), xPct: 40, yPct: 37, widthPct: 18 },
+        { id: 'd_z2', latex: 'd_{z^2}', electrons: getOcc('d_z2'), xPct: 40, yPct: 61, widthPct: 18 },
+        { id: 'd_xz', latex: 'd_{xz}', electrons: getOcc('d_xz'), xPct: 28, yPct: 84, widthPct: 16 },
+        { id: 'd_yz', latex: 'd_{yz}', electrons: getOcc('d_yz'), xPct: 52, yPct: 84, widthPct: 16 },
       ],
     };
   }
@@ -212,7 +212,7 @@ export function CFTOrbitalDiagram({
   const layout = computeDiagramLayout(geometry, orbitalOccupancies, cn5View);
 
   const svgWidth = 520;
-  const svgHeight = compact ? 235 : 275;
+  const svgHeight = compact ? 255 : 280;
 
   // Build cumulative delay index across orbitals so arrows populate cleanly
   let arrowCounter = 0;
@@ -379,10 +379,12 @@ export function CFTOrbitalDiagram({
         {layout.items.map((item) => (
           <div
             key={`lbl-${item.id}`}
-            className="pointer-events-none absolute -translate-x-1/2 text-[13px] font-medium text-[var(--text-secondary)]"
+            className={`pointer-events-none absolute -translate-x-1/2 font-medium text-[var(--text-secondary)] ${
+              compact ? 'text-[11.5px]' : 'text-[13px]'
+            }`}
             style={{
               left: `${item.xPct}%`,
-              top: `calc(${item.yPct}% + 17px)`,
+              top: `calc(${item.yPct}% + ${compact ? 14 : 17}px)`,
             }}
           >
             <KatexMath math={item.latex} />
@@ -393,7 +395,9 @@ export function CFTOrbitalDiagram({
         {layout.tierAnnotations.map((ann, idx) => (
           <div
             key={`ann-${idx}`}
-            className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[12.5px] font-medium text-[var(--text-muted)]"
+            className={`pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-medium text-[var(--text-muted)] ${
+              compact ? 'text-[11px]' : 'text-[12.5px]'
+            }`}
             style={{
               left: `${ann.xPct}%`,
               top: `${ann.yPct}%`,

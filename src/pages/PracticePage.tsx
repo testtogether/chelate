@@ -373,7 +373,7 @@ export function PracticePage({ onOpenInSolver }: PracticePageProps) {
         </div>
 
         {/* Compact Notion Status Strip */}
-        <div className="flex items-center divide-x divide-[var(--border-hairline)] rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-xs">
+        <div className="flex flex-wrap items-center divide-x divide-[var(--border-hairline)] rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-xs">
           <div className="px-3 py-1.5">
             <span className="text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
               Score
