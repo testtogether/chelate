@@ -1,0 +1,879 @@
+[
+  {
+    "formula": "[Ag(NH3)2]+",
+    "metal": "Ag",
+    "ligands": [
+      "NH3",
+      "NH3"
+    ],
+    "complex_charge": 1,
+    "gt_geometry": "linear",
+    "gt_hybridisation": "sp",
+    "gt_spin": "na",
+    "gt_unpaired": 0,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Cu(CN)2]-",
+    "metal": "Cu",
+    "ligands": [
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -1,
+    "gt_geometry": "linear",
+    "gt_hybridisation": "sp",
+    "gt_spin": "na",
+    "gt_unpaired": 0,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[HgI3]-",
+    "metal": "Hg",
+    "ligands": [
+      "I-",
+      "I-",
+      "I-"
+    ],
+    "complex_charge": -1,
+    "gt_geometry": "trigonal_planar",
+    "gt_hybridisation": "sp2",
+    "gt_spin": "na",
+    "gt_unpaired": 0,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "Ni(CO)4",
+    "metal": "Ni",
+    "ligands": [
+      "CO",
+      "CO",
+      "CO",
+      "CO"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT / JEE Main"
+  },
+  {
+    "formula": "[Ni(CN)4]2-",
+    "metal": "Ni",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT / JEE Main"
+  },
+  {
+    "formula": "[Ni(CN)4]4-",
+    "metal": "Ni",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -4,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[NiCl4]2-",
+    "metal": "Ni",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 2,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Ni(NCS)4]2-",
+    "metal": "Ni",
+    "ligands": [
+      "NCS-",
+      "NCS-",
+      "NCS-",
+      "NCS-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 2,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Ni(dmg)2]",
+    "metal": "Ni",
+    "ligands": [
+      "dmg-",
+      "dmg-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT / Salt Analysis"
+  },
+  {
+    "formula": "[Ni(PPh3)2Cl2]",
+    "metal": "Ni",
+    "ligands": [
+      "PPh3",
+      "PPh3",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 2,
+    "source": "JEE Adv PYQ"
+  },
+  {
+    "formula": "[Pd(PPh3)2Cl2]",
+    "metal": "Pd",
+    "ligands": [
+      "PPh3",
+      "PPh3",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv PYQ"
+  },
+  {
+    "formula": "[PtCl4]2-",
+    "metal": "Pt",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Pt(NH3)2Cl2]",
+    "metal": "Pt",
+    "ligands": [
+      "NH3",
+      "NH3",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT Cisplatin"
+  },
+  {
+    "formula": "[Pt(PPh3)4]",
+    "metal": "Pt",
+    "ligands": [
+      "PPh3",
+      "PPh3",
+      "PPh3",
+      "PPh3"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[RhCl(PPh3)3]",
+    "metal": "Rh",
+    "ligands": [
+      "Cl-",
+      "PPh3",
+      "PPh3",
+      "PPh3"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "Wilkinson Catalyst"
+  },
+  {
+    "formula": "[PtCl3(C2H4)]-",
+    "metal": "Pt",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "C2H4"
+    ],
+    "complex_charge": -1,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "Zeise Salt / JEE Adv"
+  },
+  {
+    "formula": "[AuCl4]-",
+    "metal": "Au",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -1,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Fe(CO)4]2-",
+    "metal": "Fe",
+    "ligands": [
+      "CO",
+      "CO",
+      "CO",
+      "CO"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv 2021"
+  },
+  {
+    "formula": "Co(CO)3(NO)",
+    "metal": "Co",
+    "ligands": [
+      "CO",
+      "CO",
+      "CO",
+      "NO"
+    ],
+    "complex_charge": 0,
+    "no_as_plus": true,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "Fe(CO)2(NO)2",
+    "metal": "Fe",
+    "ligands": [
+      "CO",
+      "CO",
+      "NO",
+      "NO"
+    ],
+    "complex_charge": 0,
+    "no_as_plus": true,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[Cu(NH3)4]2+",
+    "metal": "Cu",
+    "ligands": [
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "NCERT / JEE Main"
+  },
+  {
+    "formula": "[Cu(gly)2]",
+    "metal": "Cu",
+    "ligands": [
+      "gly-",
+      "gly-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[CuCl4]2-",
+    "metal": "Cu",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 1,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Cu(CN)4]3-",
+    "metal": "Cu",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv 2024"
+  },
+  {
+    "formula": "[Co(CN)4]2-",
+    "metal": "Co",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JD Lee / JEE"
+  },
+  {
+    "formula": "[Co(dmg)2]",
+    "metal": "Co",
+    "ligands": [
+      "dmg-",
+      "dmg-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "square_planar",
+    "gt_hybridisation": "dsp2",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[CoCl4]2-",
+    "metal": "Co",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "sp3",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 3,
+    "source": "NCERT"
+  },
+  {
+    "formula": "MnO4-",
+    "metal": "Mn",
+    "ligands": [
+      "O2-",
+      "O2-",
+      "O2-",
+      "O2-"
+    ],
+    "complex_charge": -1,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "d3s",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv Oxo Trap"
+  },
+  {
+    "formula": "CrO4^2-",
+    "metal": "Cr",
+    "ligands": [
+      "O2-",
+      "O2-",
+      "O2-",
+      "O2-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "tetrahedral",
+    "gt_hybridisation": "d3s",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv Oxo Trap"
+  },
+  {
+    "formula": "Fe(CO)5",
+    "metal": "Fe",
+    "ligands": [
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "tbp",
+    "gt_hybridisation": "dsp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[CuCl5]3-",
+    "metal": "Cu",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "tbp",
+    "gt_hybridisation": "sp3d",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 1,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "VO(acac)2",
+    "metal": "V",
+    "ligands": [
+      "O2-",
+      "acac-",
+      "acac-"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "sq_pyr",
+    "gt_hybridisation": "dsp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[Ni(CN)5]3-",
+    "metal": "Ni",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "both_tbp_sq_pyr",
+    "gt_hybridisation": "dsp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[Fe(H2O)6]2+",
+    "metal": "Fe",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 4,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Fe(H2O)6]3+",
+    "metal": "Fe",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 5,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Fe(ox)3]3-",
+    "metal": "Fe",
+    "ligands": [
+      "ox2-",
+      "ox2-",
+      "ox2-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 5,
+    "source": "JEE Main PYQ"
+  },
+  {
+    "formula": "[Fe(NCS)6]3-",
+    "metal": "Fe",
+    "ligands": [
+      "NCS-",
+      "NCS-",
+      "NCS-",
+      "NCS-",
+      "NCS-",
+      "NCS-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 5,
+    "source": "Salt Analysis / JEE Adv"
+  },
+  {
+    "formula": "[Fe(CN)6]4-",
+    "metal": "Fe",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-"
+    ],
+    "complex_charge": -4,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Fe(NH3)6]2+",
+    "metal": "Fe",
+    "ligands": [
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 4,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Mn(H2O)6]2+",
+    "metal": "Mn",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 5,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Co(H2O)6]3+",
+    "metal": "Co",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT / JEE Main"
+  },
+  {
+    "formula": "[Co(ox)3]3-",
+    "metal": "Co",
+    "ligands": [
+      "ox2-",
+      "ox2-",
+      "ox2-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[CoF6]3-",
+    "metal": "Co",
+    "ligands": [
+      "F-",
+      "F-",
+      "F-",
+      "F-",
+      "F-",
+      "F-"
+    ],
+    "complex_charge": -3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 4,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[CoF3(H2O)3]",
+    "metal": "Co",
+    "ligands": [
+      "F-",
+      "F-",
+      "F-",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 4,
+    "source": "JEE Main 2020"
+  },
+  {
+    "formula": "[NiF6]2-",
+    "metal": "Ni",
+    "ligands": [
+      "F-",
+      "F-",
+      "F-",
+      "F-",
+      "F-",
+      "F-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "JEE Adv"
+  },
+  {
+    "formula": "[PtCl6]2-",
+    "metal": "Pt",
+    "ligands": [
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-",
+      "Cl-"
+    ],
+    "complex_charge": -2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Fe(H2O)5(NO)]2+",
+    "metal": "Fe",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "NO"
+    ],
+    "complex_charge": 2,
+    "no_as_plus": true,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 3,
+    "source": "Brown Ring / JEE Adv"
+  },
+  {
+    "formula": "[Fe(CN)5(NO)]2-",
+    "metal": "Fe",
+    "ligands": [
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-",
+      "CN-",
+      "NO"
+    ],
+    "complex_charge": -2,
+    "no_as_plus": true,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 0,
+    "source": "Nitroprusside / JEE Adv"
+  },
+  {
+    "formula": "[Mn2(CO)10] (per Mn)",
+    "metal": "Mn",
+    "ligands": [
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "M-M"
+    ],
+    "complex_charge": 0,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JEE Adv (per-Mn site; dimer diamag via M-M)"
+  },
+  {
+    "formula": "[Co(NH3)6]2+",
+    "metal": "Co",
+    "ligands": [
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "high_spin",
+    "gt_unpaired": 3,
+    "source": "JD Lee"
+  },
+  {
+    "formula": "[Co(NO2)6]4-",
+    "metal": "Co",
+    "ligands": [
+      "NO2-",
+      "NO2-",
+      "NO2-",
+      "NO2-",
+      "NO2-",
+      "NO2-"
+    ],
+    "complex_charge": -4,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "low_spin",
+    "gt_unpaired": 1,
+    "source": "JEE Adv Transference"
+  },
+  {
+    "formula": "[Cr(H2O)6]3+",
+    "metal": "Cr",
+    "ligands": [
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O",
+      "H2O"
+    ],
+    "complex_charge": 3,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "d2sp3",
+    "gt_spin": "na",
+    "gt_unpaired": 3,
+    "source": "NCERT"
+  },
+  {
+    "formula": "[Ni(NH3)6]2+",
+    "metal": "Ni",
+    "ligands": [
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3",
+      "NH3"
+    ],
+    "complex_charge": 2,
+    "gt_geometry": "octahedral",
+    "gt_hybridisation": "sp3d2",
+    "gt_spin": "na",
+    "gt_unpaired": 2,
+    "source": "NCERT"
+  }
+]

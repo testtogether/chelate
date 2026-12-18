@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #ffffff;
+    --bg-sidebar: #f7f7f5;
+    --bg-surface: #f7f7f5;
+    --bg-elevated: #ffffff;
+    --bg-hover: rgba(55, 53, 47, 0.045);
+    --bg-active: rgba(55, 53, 47, 0.075);
+
+    --text-primary: #191919;
+    --text-secondary: #6b6b6b;
+    --text-muted: #9b9a97;
+
+    --border-hairline: rgba(55, 53, 47, 0.09);
+    --border-strong: rgba(55, 53, 47, 0.16);
+
+    --accent-cobalt: #2563eb;
+    --accent-cobalt-bg: rgba(37, 99, 235, 0.08);
+    --accent-cobalt-border: rgba(37, 99, 235, 0.28);
+
+    --accent-emerald: #0f7b6c;
+    --accent-emerald-bg: rgba(15, 123, 108, 0.09);
+    --accent-emerald-border: rgba(15, 123, 108, 0.28);
+
+    --accent-amber: #d9730d;
+    --accent-amber-bg: rgba(217, 115, 13, 0.09);
+    --accent-amber-border: rgba(217, 115, 13, 0.28);
+
+    --accent-rose: #e03e3e;
+    --accent-rose-bg: rgba(224, 62, 62, 0.09);
+    --accent-rose-border: rgba(224, 62, 62, 0.28);
+  }
+
+  .dark {
+    --bg-canvas: #191919;
+    --bg-sidebar: #202020;
+    --bg-surface: #202020;
+    --bg-elevated: #262626;
+    --bg-hover: rgba(255, 255, 255, 0.055);
+    --bg-active: rgba(255, 255, 255, 0.09);
+
+    --text-primary: #ececec;
+    --text-secondary: #9b9a97;
+    --text-muted: #70706e;
+
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.15);
+
+    --accent-cobalt: #60a5fa;
+    --accent-cobalt-bg: rgba(59, 130, 246, 0.14);
+    --accent-cobalt-border: rgba(96, 165, 250, 0.35);
+
+    --accent-emerald: #34d399;
+    --accent-emerald-bg: rgba(52, 211, 153, 0.12);
+    --accent-emerald-border: rgba(52, 211, 153, 0.3);
+
+    --accent-amber: #fbbf24;
+    --accent-amber-bg: rgba(251, 191, 36, 0.12);
+    --accent-amber-border: rgba(251, 191, 36, 0.3);
+
+    --accent-rose: #f87171;
+    --accent-rose-bg: rgba(248, 113, 113, 0.12);
+    --accent-rose-border: rgba(248, 113, 113, 0.3);
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.katex {
+  font-size: 1.03em;
+}
+
+.notion-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.notion-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.notion-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
